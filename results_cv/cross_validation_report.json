@@ -1,0 +1,297 @@
+{
+    "experiment": "SecureSense-X proposed context-fused adaptive sensor trust MLP",
+    "dataset": {
+        "file": "data/combined_dataset.csv",
+        "total_samples": 7500,
+        "number_of_features_before_engineering": 15,
+        "number_of_features_after_engineering": 34,
+        "class_distribution": {
+            "0": 2500,
+            "1": 2500,
+            "2": 2500
+        },
+        "synthetic_dataset": true
+    },
+    "cross_validation": {
+        "method": "StratifiedKFold",
+        "folds": 5,
+        "shuffle": true,
+        "random_state": 42,
+        "samples_per_validation_fold": 1500,
+        "preprocessing": "StandardScaler fitted inside each fold's Pipeline"
+    },
+    "model_configuration": {
+        "hidden_layer_sizes": [
+            24,
+            12
+        ],
+        "activation": "relu",
+        "solver": "adam",
+        "alpha": 0.001,
+        "learning_rate_init": 0.001,
+        "max_iter": 500,
+        "early_stopping": true,
+        "validation_fraction": 0.15,
+        "n_iter_no_change": 25
+    },
+    "fold_results": [
+        {
+            "fold": 1,
+            "training_samples": 6000,
+            "validation_samples": 1500,
+            "accuracy": 0.996,
+            "precision_macro": 0.9960474308300395,
+            "recall_macro": 0.996,
+            "f1_macro": 0.9960032195530428,
+            "false_alarm_rate": 0.0,
+            "attack_miss_rate": 0.006,
+            "confusion_matrix": [
+                [
+                    500,
+                    0,
+                    0
+                ],
+                [
+                    5,
+                    495,
+                    0
+                ],
+                [
+                    1,
+                    0,
+                    499
+                ]
+            ],
+            "training_iterations": 40
+        },
+        {
+            "fold": 2,
+            "training_samples": 6000,
+            "validation_samples": 1500,
+            "accuracy": 0.9986666666666667,
+            "precision_macro": 0.99867197875166,
+            "recall_macro": 0.9986666666666667,
+            "f1_macro": 0.9986666613333121,
+            "false_alarm_rate": 0.0,
+            "attack_miss_rate": 0.002,
+            "confusion_matrix": [
+                [
+                    500,
+                    0,
+                    0
+                ],
+                [
+                    2,
+                    498,
+                    0
+                ],
+                [
+                    0,
+                    0,
+                    500
+                ]
+            ],
+            "training_iterations": 45
+        },
+        {
+            "fold": 3,
+            "training_samples": 6000,
+            "validation_samples": 1500,
+            "accuracy": 0.9926666666666667,
+            "precision_macro": 0.9928245270711024,
+            "recall_macro": 0.9926666666666666,
+            "f1_macro": 0.9926657792259531,
+            "false_alarm_rate": 0.0,
+            "attack_miss_rate": 0.011,
+            "confusion_matrix": [
+                [
+                    500,
+                    0,
+                    0
+                ],
+                [
+                    11,
+                    489,
+                    0
+                ],
+                [
+                    0,
+                    0,
+                    500
+                ]
+            ],
+            "training_iterations": 41
+        },
+        {
+            "fold": 4,
+            "training_samples": 6000,
+            "validation_samples": 1500,
+            "accuracy": 0.9966666666666667,
+            "precision_macro": 0.9966996699669967,
+            "recall_macro": 0.9966666666666667,
+            "f1_macro": 0.9966665833312499,
+            "false_alarm_rate": 0.0,
+            "attack_miss_rate": 0.005,
+            "confusion_matrix": [
+                [
+                    500,
+                    0,
+                    0
+                ],
+                [
+                    5,
+                    495,
+                    0
+                ],
+                [
+                    0,
+                    0,
+                    500
+                ]
+            ],
+            "training_iterations": 67
+        },
+        {
+            "fold": 5,
+            "training_samples": 6000,
+            "validation_samples": 1500,
+            "accuracy": 0.9986666666666667,
+            "precision_macro": 0.99867197875166,
+            "recall_macro": 0.9986666666666667,
+            "f1_macro": 0.9986666613333121,
+            "false_alarm_rate": 0.0,
+            "attack_miss_rate": 0.002,
+            "confusion_matrix": [
+                [
+                    500,
+                    0,
+                    0
+                ],
+                [
+                    2,
+                    498,
+                    0
+                ],
+                [
+                    0,
+                    0,
+                    500
+                ]
+            ],
+            "training_iterations": 57
+        }
+    ],
+    "cross_fold_summary": [
+        {
+            "metric": "accuracy",
+            "mean": 0.9965333333333334,
+            "standard_deviation": 0.0024675674031095704,
+            "mean_percent": 99.65333333333334,
+            "standard_deviation_percentage_points": 0.24675674031095704
+        },
+        {
+            "metric": "precision_macro",
+            "mean": 0.9965831170742916,
+            "standard_deviation": 0.002405942089676608,
+            "mean_percent": 99.65831170742916,
+            "standard_deviation_percentage_points": 0.24059420896766082
+        },
+        {
+            "metric": "recall_macro",
+            "mean": 0.9965333333333334,
+            "standard_deviation": 0.002467567403109614,
+            "mean_percent": 99.65333333333334,
+            "standard_deviation_percentage_points": 0.24675674031096143
+        },
+        {
+            "metric": "f1_macro",
+            "mean": 0.9965337809553739,
+            "standard_deviation": 0.002467738168073713,
+            "mean_percent": 99.65337809553739,
+            "standard_deviation_percentage_points": 0.24677381680737132
+        },
+        {
+            "metric": "false_alarm_rate",
+            "mean": 0.0,
+            "standard_deviation": 0.0,
+            "mean_percent": 0.0,
+            "standard_deviation_percentage_points": 0.0
+        },
+        {
+            "metric": "attack_miss_rate",
+            "mean": 0.005200000000000001,
+            "standard_deviation": 0.003701351104664349,
+            "mean_percent": 0.52,
+            "standard_deviation_percentage_points": 0.37013511046643494
+        }
+    ],
+    "pooled_out_of_fold_metrics": {
+        "accuracy": 0.9965333333333334,
+        "precision_macro": 0.9965690155713909,
+        "recall_macro": 0.9965333333333334,
+        "f1_macro": 0.9965339114944124,
+        "false_alarm_rate": 0.0,
+        "attack_miss_rate": 0.0052,
+        "confusion_matrix": [
+            [
+                2500,
+                0,
+                0
+            ],
+            [
+                25,
+                2475,
+                0
+            ],
+            [
+                1,
+                0,
+                2499
+            ]
+        ]
+    },
+    "pooled_classification_report": {
+        "NORMAL": {
+            "precision": 0.9897070467141726,
+            "recall": 1.0,
+            "f1-score": 0.9948269001193792,
+            "support": 2500.0
+        },
+        "TAMPERING": {
+            "precision": 1.0,
+            "recall": 0.99,
+            "f1-score": 0.9949748743718593,
+            "support": 2500.0
+        },
+        "SPOOFING": {
+            "precision": 1.0,
+            "recall": 0.9996,
+            "f1-score": 0.9997999599919984,
+            "support": 2500.0
+        },
+        "accuracy": 0.9965333333333334,
+        "macro avg": {
+            "precision": 0.9965690155713909,
+            "recall": 0.9965333333333334,
+            "f1-score": 0.9965339114944124,
+            "support": 7500.0
+        },
+        "weighted avg": {
+            "precision": 0.9965690155713909,
+            "recall": 0.9965333333333334,
+            "f1-score": 0.9965339114944123,
+            "support": 7500.0
+        }
+    },
+    "methodology_notes": [
+        "All 7,500 dataset rows participate in stratified five-fold cross-validation.",
+        "Each row is used for validation once and for training in the other four folds.",
+        "StandardScaler is fitted separately within each fold using its training partition.",
+        "Context and adaptive trust features reproduce the formulas in evaluate_models.py.",
+        "Adaptive trust values are predefined experimental heuristics, not calibrated hardware reliability measurements.",
+        "The dataset is synthetic; this experiment does not establish physical hardware validation.",
+        "This script evaluates the existing MLP configuration; it does not optimize hyperparameters.",
+        "The Random Forest baseline and existing results are not modified.",
+        "Pooled out-of-fold metrics are calculated from one validation prediction per sample."
+    ]
+}

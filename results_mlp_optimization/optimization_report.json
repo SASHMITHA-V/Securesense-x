@@ -1,0 +1,39 @@
+{
+  "dataset_rows": 7500,
+  "class_distribution": {
+    "0": 2500,
+    "1": 2500,
+    "2": 2500
+  },
+  "folds": 5,
+  "configurations_tested": 9,
+  "selection_rule": "Highest mean macro F1; ties prefer lower mean attack miss rate, then higher mean accuracy.",
+  "best_configuration": {
+    "configuration": "MLP 64-32-16",
+    "hidden_layer_sizes": "(64, 32, 16)",
+    "activation": "relu",
+    "alpha": 0.001,
+    "learning_rate_init": 0.001,
+    "accuracy_mean": 0.9985333333333333,
+    "accuracy_std": 0.0005577733510227087,
+    "precision_macro_mean": 0.9985404956734978,
+    "precision_macro_std": 0.0005531829719848784,
+    "recall_macro_mean": 0.9985333333333333,
+    "recall_macro_std": 0.0005577733510228017,
+    "f1_macro_mean": 0.9985335917375405,
+    "f1_macro_std": 0.0005574611423923825,
+    "false_alarm_rate_mean": 0.0,
+    "false_alarm_rate_std": 0.0,
+    "attack_miss_rate_mean": 0.0022,
+    "attack_miss_rate_std": 0.0008366600265340755,
+    "pooled_accuracy": 0.9985333333333334,
+    "pooled_macro_f1": 0.9985335937837801,
+    "pooled_false_alarm_rate": 0.0,
+    "pooled_attack_miss_rate": 0.0022,
+    "elapsed_seconds": 3.2804994999987684
+  },
+  "warning": "The same cross-validation folds were used to compare and select configurations. The selected score is a model-selection estimate and may be optimistic. Independent external validation on newly collected data is still required.",
+  "hardware_validation": "Not performed; no physical ESP32/sensor validation is included.",
+  "energy_measurement": "Not performed.",
+  "random_forest": "Not modified or evaluated by this script."
+}

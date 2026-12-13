@@ -1,0 +1,15 @@
+{
+    "method": "Paired t-test",
+    "metric": "Accuracy",
+    "number_of_pairs": 5,
+    "degrees_of_freedom": 4,
+    "MLP_mean_accuracy_percent": 99.57333333333332,
+    "RF_mean_accuracy_percent": 99.92000000000002,
+    "mean_difference_percentage_points": -0.34666666666666623,
+    "t_statistic": -2.888888888888932,
+    "p_value": 0.044612673309927284,
+    "significance_level": 0.05,
+    "significant_at_0.05": true,
+    "interpretation": "Statistically significant difference detected.",
+    "limitation": "Only five CV folds were used. Fold scores are dependent because training sets overlap. Interpret the conventional paired t-test cautiously."
+}

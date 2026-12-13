@@ -1,0 +1,2 @@
+method,metric,number_of_pairs,degrees_of_freedom,MLP_mean_accuracy_percent,RF_mean_accuracy_percent,mean_difference_percentage_points,t_statistic,p_value,significance_level,significant_at_0.05,interpretation,limitation
+Paired t-test,Accuracy,5,4,99.57333333333332,99.92000000000002,-0.34666666666666623,-2.888888888888932,0.044612673309927284,0.05,True,Statistically significant difference detected.,Only five CV folds were used. Fold scores are dependent because training sets overlap. Interpret the conventional paired t-test cautiously.

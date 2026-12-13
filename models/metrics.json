@@ -1,0 +1,139 @@
+{
+  "features": [
+    "temperature",
+    "humidity",
+    "light",
+    "accel_x",
+    "accel_y",
+    "accel_z",
+    "gyro_x",
+    "gyro_y",
+    "gyro_z",
+    "temperature_delta",
+    "humidity_delta",
+    "light_delta",
+    "motion_magnitude",
+    "enclosure_open",
+    "flatline_score"
+  ],
+  "class_names": [
+    "NORMAL",
+    "TAMPERING",
+    "SPOOFING"
+  ],
+  "test_samples": 1875,
+  "random_state": 42,
+  "proposed": {
+    "accuracy": 0.9968,
+    "precision": 0.9968304278922346,
+    "recall": 0.9968,
+    "f1": 0.9967999262703012,
+    "confusion_matrix": [
+      [
+        625,
+        0,
+        0
+      ],
+      [
+        6,
+        619,
+        0
+      ],
+      [
+        0,
+        0,
+        625
+      ]
+    ],
+    "report": {
+      "NORMAL": {
+        "precision": 0.9904912836767037,
+        "recall": 1.0,
+        "f1-score": 0.9952229299363057,
+        "support": 625.0
+      },
+      "TAMPERING": {
+        "precision": 1.0,
+        "recall": 0.9904,
+        "f1-score": 0.9951768488745981,
+        "support": 625.0
+      },
+      "SPOOFING": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 625.0
+      },
+      "accuracy": 0.9968,
+      "macro avg": {
+        "precision": 0.9968304278922346,
+        "recall": 0.9968,
+        "f1-score": 0.9967999262703012,
+        "support": 1875.0
+      },
+      "weighted avg": {
+        "precision": 0.9968304278922345,
+        "recall": 0.9968,
+        "f1-score": 0.9967999262703012,
+        "support": 1875.0
+      }
+    }
+  },
+  "random_forest": {
+    "accuracy": 1.0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "confusion_matrix": [
+      [
+        625,
+        0,
+        0
+      ],
+      [
+        0,
+        625,
+        0
+      ],
+      [
+        0,
+        0,
+        625
+      ]
+    ],
+    "report": {
+      "NORMAL": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 625.0
+      },
+      "TAMPERING": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 625.0
+      },
+      "SPOOFING": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 625.0
+      },
+      "accuracy": 1.0,
+      "macro avg": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 1875.0
+      },
+      "weighted avg": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 1875.0
+      }
+    }
+  },
+  "note": "Metrics are from the generated simulated dataset. Validate again with real sensor recordings."
+}

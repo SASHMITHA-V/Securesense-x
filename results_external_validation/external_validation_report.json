@@ -1,0 +1,138 @@
+{
+    "training_dataset": "C:\\Users\\wwwse\\OneDrive\\Documents\\Downloads\\res\\SecureSenseX\\data\\combined_dataset.csv",
+    "validation_dataset": "C:\\Users\\wwwse\\OneDrive\\Documents\\Downloads\\res\\SecureSenseX\\data_external\\external_validation_dataset.csv",
+    "training_samples": 7500,
+    "validation_samples": 7500,
+    "validation_seed": 2027,
+    "validation_type": "New synthetic data generated with the same simulation formulas",
+    "proposed_model": {
+        "accuracy": 0.6686666666666666,
+        "precision_macro": 0.8329051515549967,
+        "recall_macro": 0.6686666666666666,
+        "f1_macro": 0.5613382396526984,
+        "false_alarm_rate": 0.0004,
+        "attack_miss_rate": 0.0014,
+        "confusion_matrix": [
+            [
+                2499,
+                1,
+                0
+            ],
+            [
+                7,
+                2493,
+                0
+            ],
+            [
+                0,
+                2477,
+                23
+            ]
+        ],
+        "classification_report": {
+            "NORMAL": {
+                "precision": 0.9972067039106145,
+                "recall": 0.9996,
+                "f1-score": 0.9984019176987615,
+                "support": 2500.0
+            },
+            "TAMPERING": {
+                "precision": 0.5015087507543754,
+                "recall": 0.9972,
+                "f1-score": 0.6673805380805783,
+                "support": 2500.0
+            },
+            "SPOOFING": {
+                "precision": 1.0,
+                "recall": 0.0092,
+                "f1-score": 0.01823226317875545,
+                "support": 2500.0
+            },
+            "accuracy": 0.6686666666666666,
+            "macro avg": {
+                "precision": 0.8329051515549967,
+                "recall": 0.6686666666666666,
+                "f1-score": 0.5613382396526984,
+                "support": 7500.0
+            },
+            "weighted avg": {
+                "precision": 0.8329051515549967,
+                "recall": 0.6686666666666666,
+                "f1-score": 0.5613382396526985,
+                "support": 7500.0
+            }
+        },
+        "training_time_seconds": 1.1831222000000707,
+        "prediction_time_seconds": 0.009051700000782148,
+        "model_size_kb": 116.6787109375,
+        "prediction_time_ms_per_sample": 0.0012068933334376196
+    },
+    "random_forest": {
+        "accuracy": 0.9996,
+        "precision_macro": 0.9996000532693419,
+        "recall_macro": 0.9996,
+        "f1_macro": 0.999599999984,
+        "false_alarm_rate": 0.0008,
+        "attack_miss_rate": 0.0002,
+        "confusion_matrix": [
+            [
+                2498,
+                2,
+                0
+            ],
+            [
+                1,
+                2499,
+                0
+            ],
+            [
+                0,
+                0,
+                2500
+            ]
+        ],
+        "classification_report": {
+            "NORMAL": {
+                "precision": 0.9995998399359743,
+                "recall": 0.9992,
+                "f1-score": 0.9993998799759952,
+                "support": 2500.0
+            },
+            "TAMPERING": {
+                "precision": 0.9992003198720512,
+                "recall": 0.9996,
+                "f1-score": 0.9994001199760048,
+                "support": 2500.0
+            },
+            "SPOOFING": {
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1-score": 1.0,
+                "support": 2500.0
+            },
+            "accuracy": 0.9996,
+            "macro avg": {
+                "precision": 0.9996000532693419,
+                "recall": 0.9996,
+                "f1-score": 0.999599999984,
+                "support": 7500.0
+            },
+            "weighted avg": {
+                "precision": 0.9996000532693419,
+                "recall": 0.9996,
+                "f1-score": 0.999599999984,
+                "support": 7500.0
+            }
+        },
+        "training_time_seconds": 0.48112029999902006,
+        "prediction_time_seconds": 0.04840970000077505,
+        "model_size_kb": 324.7060546875,
+        "prediction_time_ms_per_sample": 0.006454626666770006
+    },
+    "limitations": [
+        "Validation data is synthetic, not physical sensor data.",
+        "Validation uses the same data-generation distributions as training.",
+        "This does not establish generalization to real-world sensor environments.",
+        "Energy consumption was not measured."
+    ]
+}

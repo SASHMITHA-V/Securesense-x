@@ -1,0 +1,26 @@
+{% extends "base.html" %}
+{% block auth_content %}
+<div class="login-shell">
+  <div class="login-left">
+    <div class="brand large"><span class="brandmark">S</span> SecureSense-X</div>
+    <div class="eyebrow">EDGE IOT SECURITY PLATFORM</div>
+    <h1>Trust your sensors.<br><span>Detect what doesn't belong.</span></h1>
+    <p>Context-fused intelligence for sensor tampering and spoofing discrimination.</p>
+    <div class="login-pills"><span>Context Fusion</span><span>TinyML Candidate</span><span>Adaptive Trust</span></div>
+  </div>
+  <div class="login-card">
+    <div class="eyebrow">ADMINISTRATOR ACCESS</div>
+    <h2>Welcome back</h2>
+    <p class="muted">Sign in to monitor your SecureSense-X device.</p>
+    {% with messages = get_flashed_messages(with_categories=true) %}
+      {% if messages %}{% for category, message in messages %}<div class="flash {{ category }}">{{ message }}</div>{% endfor %}{% endif %}
+    {% endwith %}
+    <form method="post">
+      <label>Username</label><input name="username" required autocomplete="username" placeholder="Enter admin username">
+      <label>Password</label><input type="password" name="password" required autocomplete="current-password" placeholder="Enter password">
+      <button class="btn primary full" type="submit">Sign in <span>→</span></button>
+    </form>
+    <div class="login-hint">Demo login: <b>admin</b> / <b>SecureSense@123</b></div>
+  </div>
+</div>
+{% endblock %}

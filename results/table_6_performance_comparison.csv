@@ -1,0 +1,3 @@
+Model,Accuracy (%),Macro Precision (%),Macro Recall (%),Macro F1 (%),False Alarm Rate (%),Attack Miss Rate (%),Median Latency (ms/sample),P95 Latency (ms/sample)
+Proposed Context-Fused TinyML,99.73333333333333,99.73544973544973,99.73333333333333,99.7333290665984,0.0,0.4,0.0009290933337373038,0.0013797733335619944
+Random Forest,100.0,100.0,100.0,100.0,0.0,0.0,0.024753066666501886,0.026113264000062676

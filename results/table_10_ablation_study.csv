@@ -1,0 +1,4 @@
+Model Configuration,Accuracy (%),Macro Precision (%),Macro Recall (%),Macro F1 (%)
+Sensor-only MLP,99.68,99.68304278922346,99.68,99.67999262703012
+Context fusion without adaptive trust,99.68,99.6822015991345,99.68,99.67978082059959
+Context fusion with adaptive sensor trust,99.73333333333333,99.73544973544973,99.73333333333333,99.7333290665984

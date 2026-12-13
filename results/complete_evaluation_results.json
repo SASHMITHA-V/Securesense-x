@@ -1,0 +1,355 @@
+{
+    "dataset": {
+        "total_samples": 7500,
+        "training_samples": 5625,
+        "testing_samples": 1875,
+        "random_state": 42,
+        "test_size": 0.25,
+        "class_names": [
+            "NORMAL",
+            "TAMPERING",
+            "SPOOFING"
+        ]
+    },
+    "proposed_model": {
+        "accuracy": 0.9973333333333333,
+        "precision_macro": 0.9973544973544973,
+        "recall_macro": 0.9973333333333333,
+        "f1_macro": 0.997333290665984,
+        "false_alarm_rate": 0.0,
+        "attack_miss_rate": 0.004,
+        "confusion_matrix": [
+            [
+                625,
+                0,
+                0
+            ],
+            [
+                5,
+                620,
+                0
+            ],
+            [
+                0,
+                0,
+                625
+            ]
+        ],
+        "classification_report": {
+            "NORMAL": {
+                "precision": 0.9920634920634921,
+                "recall": 1.0,
+                "f1-score": 0.9960159362549801,
+                "support": 625.0
+            },
+            "TAMPERING": {
+                "precision": 1.0,
+                "recall": 0.992,
+                "f1-score": 0.9959839357429718,
+                "support": 625.0
+            },
+            "SPOOFING": {
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1-score": 1.0,
+                "support": 625.0
+            },
+            "accuracy": 0.9973333333333333,
+            "macro avg": {
+                "precision": 0.9973544973544973,
+                "recall": 0.9973333333333333,
+                "f1-score": 0.997333290665984,
+                "support": 1875.0
+            },
+            "weighted avg": {
+                "precision": 0.9973544973544973,
+                "recall": 0.9973333333333333,
+                "f1-score": 0.9973332906659841,
+                "support": 1875.0
+            }
+        },
+        "training_time_seconds": 0.6828428000007989,
+        "model_size_kb": 32.794921875,
+        "process_rss_before_mb": 167.33203125,
+        "process_rss_after_mb": 170.046875,
+        "process_rss_change_mb": 2.71484375,
+        "median_latency_ms_per_sample": 0.0009290933337373038,
+        "p95_latency_ms_per_sample": 0.0013797733335619944,
+        "throughput_samples_per_second": 1076318.1304697045
+    },
+    "random_forest": {
+        "accuracy": 1.0,
+        "precision_macro": 1.0,
+        "recall_macro": 1.0,
+        "f1_macro": 1.0,
+        "false_alarm_rate": 0.0,
+        "attack_miss_rate": 0.0,
+        "confusion_matrix": [
+            [
+                625,
+                0,
+                0
+            ],
+            [
+                0,
+                625,
+                0
+            ],
+            [
+                0,
+                0,
+                625
+            ]
+        ],
+        "classification_report": {
+            "NORMAL": {
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1-score": 1.0,
+                "support": 625.0
+            },
+            "TAMPERING": {
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1-score": 1.0,
+                "support": 625.0
+            },
+            "SPOOFING": {
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1-score": 1.0,
+                "support": 625.0
+            },
+            "accuracy": 1.0,
+            "macro avg": {
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1-score": 1.0,
+                "support": 1875.0
+            },
+            "weighted avg": {
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1-score": 1.0,
+                "support": 1875.0
+            }
+        },
+        "training_time_seconds": 0.42928609999944456,
+        "model_size_kb": 296.6181640625,
+        "process_rss_before_mb": 170.046875,
+        "process_rss_after_mb": 175.66015625,
+        "process_rss_change_mb": 5.61328125,
+        "median_latency_ms_per_sample": 0.024753066666501886,
+        "p95_latency_ms_per_sample": 0.026113264000062676,
+        "throughput_samples_per_second": 40399.03473266573
+    },
+    "ablation": {
+        "sensor_only": {
+            "accuracy": 0.9968,
+            "precision_macro": 0.9968304278922346,
+            "recall_macro": 0.9968,
+            "f1_macro": 0.9967999262703012,
+            "false_alarm_rate": 0.0,
+            "attack_miss_rate": 0.0048,
+            "confusion_matrix": [
+                [
+                    625,
+                    0,
+                    0
+                ],
+                [
+                    6,
+                    619,
+                    0
+                ],
+                [
+                    0,
+                    0,
+                    625
+                ]
+            ],
+            "classification_report": {
+                "NORMAL": {
+                    "precision": 0.9904912836767037,
+                    "recall": 1.0,
+                    "f1-score": 0.9952229299363057,
+                    "support": 625.0
+                },
+                "TAMPERING": {
+                    "precision": 1.0,
+                    "recall": 0.9904,
+                    "f1-score": 0.9951768488745981,
+                    "support": 625.0
+                },
+                "SPOOFING": {
+                    "precision": 1.0,
+                    "recall": 1.0,
+                    "f1-score": 1.0,
+                    "support": 625.0
+                },
+                "accuracy": 0.9968,
+                "macro avg": {
+                    "precision": 0.9968304278922346,
+                    "recall": 0.9968,
+                    "f1-score": 0.9967999262703012,
+                    "support": 1875.0
+                },
+                "weighted avg": {
+                    "precision": 0.9968304278922345,
+                    "recall": 0.9968,
+                    "f1-score": 0.9967999262703012,
+                    "support": 1875.0
+                }
+            },
+            "training_time_seconds": 0.6952532000013889,
+            "model_size_kb": 21.982421875,
+            "process_rss_before_mb": 175.66015625,
+            "process_rss_after_mb": 175.15625,
+            "process_rss_change_mb": -0.50390625,
+            "median_latency_ms_per_sample": 0.0006157066663339114,
+            "p95_latency_ms_per_sample": 0.001025362666211246,
+            "throughput_samples_per_second": 1624150.0290296967
+        },
+        "context_without_trust": {
+            "accuracy": 0.9968,
+            "precision_macro": 0.996822015991345,
+            "recall_macro": 0.9968,
+            "f1_macro": 0.9967978082059958,
+            "false_alarm_rate": 0.0,
+            "attack_miss_rate": 0.004,
+            "confusion_matrix": [
+                [
+                    625,
+                    0,
+                    0
+                ],
+                [
+                    5,
+                    619,
+                    1
+                ],
+                [
+                    0,
+                    0,
+                    625
+                ]
+            ],
+            "classification_report": {
+                "NORMAL": {
+                    "precision": 0.9920634920634921,
+                    "recall": 1.0,
+                    "f1-score": 0.9960159362549801,
+                    "support": 625.0
+                },
+                "TAMPERING": {
+                    "precision": 1.0,
+                    "recall": 0.9904,
+                    "f1-score": 0.9951768488745981,
+                    "support": 625.0
+                },
+                "SPOOFING": {
+                    "precision": 0.9984025559105432,
+                    "recall": 1.0,
+                    "f1-score": 0.9992006394884093,
+                    "support": 625.0
+                },
+                "accuracy": 0.9968,
+                "macro avg": {
+                    "precision": 0.996822015991345,
+                    "recall": 0.9968,
+                    "f1-score": 0.9967978082059958,
+                    "support": 1875.0
+                },
+                "weighted avg": {
+                    "precision": 0.996822015991345,
+                    "recall": 0.9968,
+                    "f1-score": 0.9967978082059957,
+                    "support": 1875.0
+                }
+            },
+            "training_time_seconds": 0.8638135000001057,
+            "model_size_kb": 24.521484375,
+            "process_rss_before_mb": 175.15625,
+            "process_rss_after_mb": 175.16015625,
+            "process_rss_change_mb": 0.00390625,
+            "median_latency_ms_per_sample": 0.0006478666667438423,
+            "p95_latency_ms_per_sample": 0.0006942373330336218,
+            "throughput_samples_per_second": 1543527.474605182
+        },
+        "context_with_trust": {
+            "accuracy": 0.9973333333333333,
+            "precision_macro": 0.9973544973544973,
+            "recall_macro": 0.9973333333333333,
+            "f1_macro": 0.997333290665984,
+            "false_alarm_rate": 0.0,
+            "attack_miss_rate": 0.004,
+            "confusion_matrix": [
+                [
+                    625,
+                    0,
+                    0
+                ],
+                [
+                    5,
+                    620,
+                    0
+                ],
+                [
+                    0,
+                    0,
+                    625
+                ]
+            ],
+            "classification_report": {
+                "NORMAL": {
+                    "precision": 0.9920634920634921,
+                    "recall": 1.0,
+                    "f1-score": 0.9960159362549801,
+                    "support": 625.0
+                },
+                "TAMPERING": {
+                    "precision": 1.0,
+                    "recall": 0.992,
+                    "f1-score": 0.9959839357429718,
+                    "support": 625.0
+                },
+                "SPOOFING": {
+                    "precision": 1.0,
+                    "recall": 1.0,
+                    "f1-score": 1.0,
+                    "support": 625.0
+                },
+                "accuracy": 0.9973333333333333,
+                "macro avg": {
+                    "precision": 0.9973544973544973,
+                    "recall": 0.9973333333333333,
+                    "f1-score": 0.997333290665984,
+                    "support": 1875.0
+                },
+                "weighted avg": {
+                    "precision": 0.9973544973544973,
+                    "recall": 0.9973333333333333,
+                    "f1-score": 0.9973332906659841,
+                    "support": 1875.0
+                }
+            },
+            "training_time_seconds": 0.6828428000007989,
+            "model_size_kb": 32.794921875,
+            "process_rss_before_mb": 167.33203125,
+            "process_rss_after_mb": 170.046875,
+            "process_rss_change_mb": 2.71484375,
+            "median_latency_ms_per_sample": 0.0009290933337373038,
+            "p95_latency_ms_per_sample": 0.0013797733335619944,
+            "throughput_samples_per_second": 1076318.1304697045
+        }
+    },
+    "methodology_notes": [
+        "Dataset is synthetic.",
+        "Same stratified split was used for all models.",
+        "False alarm rate is defined as NORMAL-class false positive rate.",
+        "Adaptive trust scores use predefined heuristic formulas.",
+        "Energy consumption was not measured.",
+        "Process RSS is process-level memory, not isolated model RAM.",
+        "Hardware deployment and real-world validation are not established by this experiment."
+    ]
+}

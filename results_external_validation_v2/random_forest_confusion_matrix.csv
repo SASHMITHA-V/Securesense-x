@@ -1,0 +1,4 @@
+,Predicted NORMAL,Predicted TAMPERING,Predicted SPOOFING
+Actual NORMAL,2494,4,2
+Actual TAMPERING,1,2499,0
+Actual SPOOFING,0,0,2500

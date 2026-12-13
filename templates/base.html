@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SecureSense-X | {{ title or "IoT Security" }}</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+  <div class="announcement">SECURESENSE-X&nbsp; / &nbsp;Context-Fused TinyML for Adaptive Sensor Trust</div>
+  {% if session.get('logged_in') %}
+  <header class="topnav">
+    <a class="brand" href="{{ url_for('dashboard') }}"><span class="brandmark">S</span> SecureSense-X</a>
+    <nav class="navlinks">
+      <a href="{{ url_for('dashboard') }}">Dashboard</a>
+      <a href="{{ url_for('sensors') }}">Sensors</a>
+      <a href="{{ url_for('detection') }}">Detection</a>
+      <a href="{{ url_for('trust') }}">Trust</a>
+      <a href="{{ url_for('simulation') }}">Simulation</a>
+      <a href="{{ url_for('alerts') }}">Alerts</a>
+      <a href="{{ url_for('logout') }}">Log out</a>
+    </nav>
+  </header>
+  <div class="layout">
+    <aside class="sidebar">
+      <div class="side-label">MONITORING</div>
+      <a class="{{ 'active' if page=='dashboard' else '' }}" href="{{ url_for('dashboard') }}">▦ &nbsp; Dashboard</a>
+      <a class="{{ 'active' if page=='sensors' else '' }}" href="{{ url_for('sensors') }}">◉ &nbsp; Live Sensor Monitoring</a>
+      <a class="{{ 'active' if page=='detection' else '' }}" href="{{ url_for('detection') }}">⌁ &nbsp; TinyML Detection</a>
+      <a class="{{ 'active' if page=='trust' else '' }}" href="{{ url_for('trust') }}">◇ &nbsp; Adaptive Sensor Trust</a>
+      <div class="side-label">SECURITY</div>
+      <a class="{{ 'active' if page=='simulation' else '' }}" href="{{ url_for('simulation') }}">⚑ &nbsp; Attack Simulation</a>
+      <a class="{{ 'active' if page=='alerts' else '' }}" href="{{ url_for('alerts') }}">! &nbsp; Security Alerts</a>
+      <a class="{{ 'active' if page=='control' else '' }}" href="{{ url_for('control') }}">⚙ &nbsp; Manual Control</a>
+      <div class="side-label">ANALYTICS</div>
+      <a class="{{ 'active' if page=='history' else '' }}" href="{{ url_for('history') }}">▤ &nbsp; Historical Analysis</a>
+      <a class="{{ 'active' if page=='performance' else '' }}" href="{{ url_for('performance') }}">▥ &nbsp; Model Performance</a>
+      <a class="{{ 'active' if page=='comparison' else '' }}" href="{{ url_for('comparison') }}">⇄ &nbsp; Algorithm Comparison</a>
+      <div class="sidebar-foot"><span class="online-dot"></span> Python simulation mode</div>
+    </aside>
+    <main class="main">
+      {% with messages = get_flashed_messages(with_categories=true) %}
+        {% if messages %}{% for category, message in messages %}<div class="flash {{ category }}">{{ message }}</div>{% endfor %}{% endif %}
+      {% endwith %}
+      {% block content %}{% endblock %}
+      <footer>SecureSense-X · Python software prototype · Replace simulated readings with validated hardware data before research claims.</footer>
+    </main>
+  </div>
+  {% else %}
+    {% block auth_content %}{% endblock %}
+  {% endif %}
+  <script src="{{ url_for('static', filename='js/app.js') }}"></script>
+</body>
+</html>
